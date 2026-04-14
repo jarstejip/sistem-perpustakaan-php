@@ -25,3 +25,14 @@ CREATE TABLE IF NOT EXISTS peminjaman (
     FOREIGN KEY (id_anggota) REFERENCES anggota(id_anggota) ON DELETE CASCADE,
     FOREIGN KEY (id_buku) REFERENCES buku(id_buku) ON DELETE CASCADE
 );
+
+CREATE TABLE IF NOT EXISTS users (
+    id_user INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
+
+INSERT INTO users (nama, username, password) VALUES 
+('Administrator', 'admin', MD5('admin123')) 
+ON DUPLICATE KEY UPDATE id_user=id_user;

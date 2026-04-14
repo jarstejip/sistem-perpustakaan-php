@@ -23,6 +23,7 @@ $base_url = "http://localhost/perpustakaan";
             <li><a href="<?= $base_url ?>/anggota/index.php"><i class="fas fa-users"></i> Anggota</a></li>
             <li><a href="<?= $base_url ?>/buku/index.php"><i class="fas fa-book"></i> Buku</a></li>
             <li><a href="<?= $base_url ?>/peminjaman/index.php"><i class="fas fa-hand-holding-hand"></i> Peminjaman</a></li>
+            <li style="margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;"><a href="<?= $base_url ?>/logout.php" onclick="return confirm('Apakah Anda yakin ingin logout?');"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
         </ul>
     </aside>
 
